@@ -15,13 +15,13 @@
 
 ### 👩‍💻 Sobre mim
 
-Sou técnica em Informática e estou no último período do curso de **Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)** pelo IFNMG. Minha paixão é entender as dores das pessoas e de negócios reais e traduzir isso em código que simplifica o dia a dia.
+Sou técnica em Informática e estou no último período do curso de **Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)** pelo IFNMG.
 
-Atualmente busco minha **primeira oportunidade focada em Desenvolvimento (Estágio ou Júnior)**. 
+Atualmente busco **oportunidade focada em Desenvolvimento (Estágio ou Júnior)**. 
 
 - 🎓 **Formação:** Reta final em TADS (IFNMG) | Técnica em Informática.
 - 💼 **O que faço hoje:** Sou Estagiária de T.I na Hágil Terapêutica (suporte e ERP Sankhya) e Professora de Informática para turmas de curso técnico do Estado.
-- 🐧 **Meu ambiente:** Desenvolvo e uso **Linux Mint** diariamente.
+- 🐧 **Meu ambiente:** Desenvolvo e uso **Linux** diariamente.
 - 🚀 **Meu foco:** Front-End, Back-End ou Full-Stack. Onde houver um problema para resolver, eu quero estar!
 
 ---
