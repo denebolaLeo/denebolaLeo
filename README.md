@@ -1,6 +1,6 @@
 <h1 align="center">Olá eu sou a Ana Clara! </h1>
 
-<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas | Criadora de soluções reais</h3>
+<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ana-clara-francino-b39730237/" target="_blank">
